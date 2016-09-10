@@ -1,5 +1,2 @@
 Welcome to the NoteForReactNative wiki!
-```java
-public void text(){
-}
-```
+1. 使用Flexbox布局
